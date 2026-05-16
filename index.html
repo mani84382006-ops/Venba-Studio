@@ -1,43 +1,881 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-  <title>Dream House Planner</title>
+  <!-- SEO Meta Tags -->
+  <title>Venba Studio | Premium Photography in Tamil Nadu – Capturing Emotions Forever</title>
+  <meta name="description" content="Venba Studio – Tamil Nadu's premium photography studio specialising in Wedding, Baby Shoot, Yellow Bathing Festival & Photo Frame Work. Luxury cinematic photography that captures your emotions forever." />
+  <meta name="keywords" content="Venba Studio, Tamil Nadu photography, wedding photographer Tamil Nadu, baby shoot Chennai, paal kudam photography, yellow bathing festival photography, photo frame work, South Indian wedding photography, luxury photography studio" />
+  <meta name="author" content="Venba Studio" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://venbastudio.com/" />
 
-  <!-- CSS -->
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://venbastudio.com/" />
+  <meta property="og:title" content="Venba Studio | Capturing Emotions Forever" />
+  <meta property="og:description" content="Premium photography studio in Tamil Nadu. Wedding, Baby Shoot, Yellow Bathing Festival & Photo Frame Work with cinematic luxury." />
+  <meta property="og:image" content="https://venbastudio.com/og-image.jpg" />
+  <meta property="og:locale" content="en_IN" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Venba Studio | Capturing Emotions Forever" />
+  <meta name="twitter:description" content="Luxury photography studio in Tamil Nadu – Wedding, Baby, Yellow Bathing & Frames." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@200;300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css" />
 
-  <!-- React -->
-  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
-  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-
-  <!-- Babel -->
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-
-  <!-- Three.js -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-
-  <!-- Orbit Controls -->
-  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
-
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PhotographyBusiness",
+    "name": "Venba Studio",
+    "description": "Premium photography studio in Tamil Nadu capturing weddings, baby shoots, yellow bathing festival and photo frame work.",
+    "url": "https://venbastudio.com",
+    "telephone": "+91-98765-43210",
+    "email": "hello@venbastudio.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Coimbatore",
+      "addressRegion": "Tamil Nadu",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
 </head>
-
 <body>
 
-  <!-- React Root -->
-  <div id="root"></div>
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  LOADING SCREEN                             -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__logo">
+        <span class="loader__vs">VS</span>
+      </div>
+      <div class="loader__name">Venba Studio</div>
+      <div class="loader__bar"><div class="loader__fill"></div></div>
+    </div>
+  </div>
 
-  <!-- React Hooks Global -->
-  <script>
-    const { useState, useEffect, useRef, useCallback } = React;
-  </script>
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  NAVBAR                                     -->
+  <!-- ═══════════════════════════════════════════ -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="navbar__container">
+      <a href="#home" class="navbar__logo" aria-label="Venba Studio Home">
+        <span class="navbar__logo-emblem">VS</span>
+        <span class="navbar__logo-text">Venba<em>Studio</em></span>
+      </a>
 
-  <!-- App.js -->
-  <script type="text/babel" src="App.js"></script>
+      <nav class="navbar__nav" id="navMenu" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__list">
+          <li><a href="#home"       class="navbar__link" data-nav="home">Home</a></li>
+          <li><a href="#about"      class="navbar__link" data-nav="about">About</a></li>
+          <li><a href="#services"   class="navbar__link" data-nav="services">Services</a></li>
+          <li><a href="#portfolio"  class="navbar__link" data-nav="portfolio">Portfolio</a></li>
+          <li><a href="#testimonials" class="navbar__link" data-nav="testimonials">Reviews</a></li>
+          <li><a href="#contact"    class="navbar__link nav-cta" data-nav="contact">Book Now</a></li>
+        </ul>
+      </nav>
 
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  HERO SECTION                               -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero__bg">
+      <!-- Cinematic gradient background simulating studio imagery -->
+      <div class="hero__gradient"></div>
+      <div class="hero__grain"></div>
+      <div class="hero__vignette"></div>
+    </div>
+
+    <!-- Floating film-strip lines -->
+    <div class="hero__filmstrip" aria-hidden="true">
+      <div class="filmstrip__line filmstrip__line--1"></div>
+      <div class="filmstrip__line filmstrip__line--2"></div>
+    </div>
+
+    <div class="hero__content">
+      <div class="hero__pretitle reveal-hero">
+        <span class="hero__rule"></span>
+        <span>Tamil Nadu's Premier Photography Studio</span>
+        <span class="hero__rule"></span>
+      </div>
+      <h1 class="hero__title reveal-hero">
+        <span class="hero__title-line">Capturing</span>
+        <span class="hero__title-line hero__title-line--gold"><em>Emotions</em></span>
+        <span class="hero__title-line">Forever</span>
+      </h1>
+      <p class="hero__sub reveal-hero">
+        Where every frame whispers a story. Luxury cinematic photography for life's most precious moments.
+      </p>
+      <div class="hero__ctas reveal-hero">
+        <a href="#portfolio" class="btn btn--gold">View Our Work</a>
+        <a href="#contact"   class="btn btn--outline">Book a Session</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <div class="scroll-hint__mouse"><div class="scroll-hint__wheel"></div></div>
+      <span>Scroll</span>
+    </div>
+
+    <!-- Floating badge -->
+    <div class="hero__badge" aria-hidden="true">
+      <div class="badge__ring">
+        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path id="badgeCircle" d="M60,10 a50,50 0 1,1 -0.001,0" fill="none"/>
+          <text>
+            <textPath href="#badgeCircle" startOffset="0">
+              ✦ VENBA STUDIO ✦ EST. 2015 ✦ COIMBATORE ✦ PREMIUM ✦
+            </textPath>
+          </text>
+        </svg>
+        <div class="badge__center">VS</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  MARQUEE STRIP                              -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Wedding Photography</span><span class="marquee__dot">✦</span>
+      <span>Baby Shoot</span><span class="marquee__dot">✦</span>
+      <span>Yellow Bathing Festival</span><span class="marquee__dot">✦</span>
+      <span>Photo Frame Work</span><span class="marquee__dot">✦</span>
+      <span>Luxury Studio</span><span class="marquee__dot">✦</span>
+      <span>Tamil Nadu</span><span class="marquee__dot">✦</span>
+      <span>Wedding Photography</span><span class="marquee__dot">✦</span>
+      <span>Baby Shoot</span><span class="marquee__dot">✦</span>
+      <span>Yellow Bathing Festival</span><span class="marquee__dot">✦</span>
+      <span>Photo Frame Work</span><span class="marquee__dot">✦</span>
+      <span>Luxury Studio</span><span class="marquee__dot">✦</span>
+      <span>Tamil Nadu</span><span class="marquee__dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  ABOUT SECTION                              -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="about section" id="about" aria-labelledby="about-heading">
+    <div class="container">
+
+      <div class="about__layout">
+        <div class="about__visual scroll-reveal">
+          <div class="about__frame-outer">
+            <div class="about__frame-inner">
+              <div class="about__image-placeholder">
+                <!-- Decorative art representing studio imagery -->
+                <div class="about__camera-art" aria-hidden="true">
+                  <div class="camera__body">
+                    <div class="camera__lens"></div>
+                    <div class="camera__flash"></div>
+                    <div class="camera__shutter"></div>
+                  </div>
+                </div>
+                <div class="about__image-label">Venba Studio</div>
+              </div>
+            </div>
+          </div>
+          <div class="about__experience-badge">
+            <span class="badge__number">10<sup>+</sup></span>
+            <span class="badge__text">Years of<br>Excellence</span>
+          </div>
+          <!-- Decorative gold lines -->
+          <div class="about__deco-line about__deco-line--h" aria-hidden="true"></div>
+          <div class="about__deco-line about__deco-line--v" aria-hidden="true"></div>
+        </div>
+
+        <div class="about__text scroll-reveal">
+          <div class="section__label">Our Story</div>
+          <h2 class="section__heading" id="about-heading">
+            More Than Photos —<br><em>We Preserve Memories</em>
+          </h2>
+          <p class="about__para">
+            Born in the cultural heartland of Tamil Nadu, Venba Studio was founded with a singular vision: to transform fleeting moments into timeless treasures. We don't just photograph — we feel, we connect, we create art.
+          </p>
+          <p class="about__para">
+            Over a decade of crafting cinematic stories across Tamil Nadu, we've had the honour of being part of over 500 weddings, 1,200 baby milestones, and countless yellow bathing celebrations. Every photograph we deliver carries a piece of our soul.
+          </p>
+          <div class="about__values">
+            <div class="about__value">
+              <div class="value__icon">◈</div>
+              <div>
+                <div class="value__title">Cinematic Vision</div>
+                <div class="value__text">Every shoot is directed like a film.</div>
+              </div>
+            </div>
+            <div class="about__value">
+              <div class="value__icon">◈</div>
+              <div>
+                <div class="value__title">Emotional First</div>
+                <div class="value__text">We capture feelings, not just faces.</div>
+              </div>
+            </div>
+            <div class="about__value">
+              <div class="value__icon">◈</div>
+              <div>
+                <div class="value__title">Premium Quality</div>
+                <div class="value__text">Luxury gear, luxury results.</div>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn--gold">Start Your Journey</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  SERVICES SECTION                           -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="services section" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section__intro scroll-reveal">
+        <div class="section__label">What We Offer</div>
+        <h2 class="section__heading" id="services-heading">
+          Our <em>Signature</em> Services
+        </h2>
+        <p class="section__sub">Curated experiences for life's most precious chapters</p>
+      </div>
+
+      <div class="services__grid">
+
+        <!-- Wedding Photography -->
+        <article class="service-card scroll-reveal" aria-label="Wedding Photography">
+          <div class="service-card__glow"></div>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 12C32 12 20 20 20 30C20 36.627 25.373 42 32 42C38.627 42 44 36.627 44 30C44 20 32 12 32 12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M24 52H40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M32 42V52" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M18 16L14 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M46 16L50 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="32" cy="30" r="4" stroke="currentColor" stroke-width="2"/>
+            </svg>
+          </div>
+          <div class="service-card__number">01</div>
+          <h3 class="service-card__title">Wedding Photography</h3>
+          <p class="service-card__desc">
+            From the mehendi morning to the sacred fire, we document every whispered vow and joyful tear with cinematic artistry that honours Tamil wedding traditions.
+          </p>
+          <ul class="service-card__list">
+            <li>Pre-wedding shoot included</li>
+            <li>Full-day coverage</li>
+            <li>Drone & candid photography</li>
+            <li>Premium album design</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Enquire Now <span>→</span></a>
+        </article>
+
+        <!-- Baby Shoot -->
+        <article class="service-card scroll-reveal" aria-label="Baby Shoot">
+          <div class="service-card__glow"></div>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="22" r="10" stroke="currentColor" stroke-width="2"/>
+              <path d="M16 50C16 41.163 23.163 34 32 34C40.837 34 48 41.163 48 50" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M26 20C26 20 28 24 32 24C36 24 38 20 38 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="28" cy="20" r="1.5" fill="currentColor"/>
+              <circle cx="36" cy="20" r="1.5" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="service-card__number">02</div>
+          <h3 class="service-card__title">Baby Shoot</h3>
+          <p class="service-card__desc">
+            Tiny fingers, sleepy yawns, first smiles — we create dreamy, gentle portraits of your newborn or growing child in our cosy, safe studio environment.
+          </p>
+          <ul class="service-card__list">
+            <li>Newborn to toddler shoots</li>
+            <li>Prop & theme styling</li>
+            <li>Milestone & birthday sessions</li>
+            <li>Family portraits included</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Enquire Now <span>→</span></a>
+        </article>
+
+        <!-- Yellow Bathing Festival -->
+        <article class="service-card scroll-reveal" aria-label="Yellow Bathing Festival Photography">
+          <div class="service-card__glow"></div>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="32" cy="28" r="12" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 44C20 44 24 40 32 40C40 40 44 44 44 44" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14 52C14 52 20 46 32 46C44 46 50 52 50 52" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M32 16V12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M22 19L19 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M42 19L45 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-card__number">03</div>
+          <h3 class="service-card__title">Yellow Bathing Festival</h3>
+          <p class="service-card__desc">
+            The sacred Paal Kudam and Seemantham rituals deserve photography as vibrant as the turmeric itself. We capture every golden, joyful moment of this divine celebration.
+          </p>
+          <ul class="service-card__list">
+            <li>Seemantham ceremony coverage</li>
+            <li>Traditional ritual documentation</li>
+            <li>Family groupings</li>
+            <li>Vibrant colour editing</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Enquire Now <span>→</span></a>
+        </article>
+
+        <!-- Photo Frame Work -->
+        <article class="service-card scroll-reveal" aria-label="Photo Frame Work">
+          <div class="service-card__glow"></div>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="10" width="44" height="44" rx="2" stroke="currentColor" stroke-width="2"/>
+              <rect x="18" y="18" width="28" height="28" rx="1" stroke="currentColor" stroke-width="2"/>
+              <circle cx="32" cy="32" r="6" stroke="currentColor" stroke-width="2"/>
+              <path d="M10 22H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M10 42H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M46 22H54" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M46 42H54" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="service-card__number">04</div>
+          <h3 class="service-card__title">Photo Frame Work</h3>
+          <p class="service-card__desc">
+            Transform your favourite memories into exquisite wall art. Our premium framing service uses archival materials and luxurious finishes to create heirloom-quality pieces.
+          </p>
+          <ul class="service-card__list">
+            <li>Canvas, acrylic & wooden frames</li>
+            <li>Custom sizing available</li>
+            <li>Collage & split-panel designs</li>
+            <li>Gift-ready packaging</li>
+          </ul>
+          <a href="#contact" class="service-card__link">Enquire Now <span>→</span></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  PORTFOLIO SECTION                          -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="portfolio section" id="portfolio" aria-labelledby="portfolio-heading">
+    <div class="container">
+      <div class="section__intro scroll-reveal">
+        <div class="section__label">Our Work</div>
+        <h2 class="section__heading" id="portfolio-heading">
+          Stories We've <em>Told</em>
+        </h2>
+        <p class="section__sub">A glimpse into the world of Venba Studio</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="portfolio__filters scroll-reveal" role="tablist" aria-label="Portfolio categories">
+        <button class="filter-btn filter-btn--active" data-filter="all"      role="tab" aria-selected="true">All</button>
+        <button class="filter-btn"                   data-filter="wedding"   role="tab" aria-selected="false">Wedding</button>
+        <button class="filter-btn"                   data-filter="baby"      role="tab" aria-selected="false">Baby</button>
+        <button class="filter-btn"                   data-filter="festival"  role="tab" aria-selected="false">Festival</button>
+        <button class="filter-btn"                   data-filter="frames"    role="tab" aria-selected="false">Frames</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="portfolio__grid" id="portfolioGrid" role="list">
+        <!-- Wedding 1 -->
+        <div class="portfolio__item" data-category="wedding" role="listitem">
+          <div class="portfolio__thumb">
+            <div class="portfolio__img-wrap portfolio__color--1">
+              <div class="portfolio__overlay">
+                <button class="portfolio__expand" aria-label="View Wedding Portrait" data-lightbox="0">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <div class="portfolio__placeholder">
+                <span class="portfolio__category-icon">💍</span>
+                <span>Wedding Portrait</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Baby 1 -->
+        <div class="portfolio__item portfolio__item--tall" data-category="baby" role="listitem">
+          <div class="portfolio__thumb">
+            <div class="portfolio__img-wrap portfolio__color--2">
+              <div class="portfolio__overlay">
+                <button class="portfolio__expand" aria-label="View Newborn Session" data-lightbox="1">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <div class="portfolio__placeholder">
+                <span class="portfolio__category-icon">👶</span>
+                <span>Newborn Session</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Festival 1 -->
+        <div class="portfolio__item" data-category="festival" role="listitem">
+          <div class="portfolio__thumb">
+            <div class="portfolio__img-wrap portfolio__color--3">
+              <div class="portfolio__overlay">
+                <button class="portfolio__expand" aria-label="View Yellow Bathing Ceremony" data-lightbox="2">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <div class="portfolio__placeholder">
+                <span class="portfolio__category-icon">🌼</span>
+                <span>Yellow Bathing Ceremony</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Frames 1 -->
+        <div class="portfolio__item portfolio__item--wide" data-category="frames" role="listitem">
+          <div class="portfolio__thumb">
+            <div class="portfolio__img-wrap portfolio__color--4">
+              <div class="portfolio__overlay">
+                <button class="portfolio__expand" aria-label="View Premium Frame Work" data-lightbox="3">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <div class="portfolio__placeholder">
+                <span class="portfolio__category-icon">🖼️</span>
+                <span>Premium Frame Work</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Wedding 2 -->
+        <div class="portfolio__item" data-category="wedding" role="listitem">
+          <div class="portfolio__thumb">
+            <div class="portfolio__img-wrap portfolio__color--5">
+              <div class="portfolio__overlay">
+                <button class="portfolio__expand" aria-label="View Mehendi Morning" data-lightbox="4">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <div class="portfolio__placeholder">
+                <span class="portfolio__category-icon">💍</span>
+                <span>Mehendi Morning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Baby 2 -->
+        <div class="portfolio__item" data-category="baby" role="listitem">
+          <div class="portfolio__thumb">
+            <div class="portfolio__img-wrap portfolio__color--6">
+              <div class="portfolio__overlay">
+                <button class="portfolio__expand" aria-label="View Birthday Milestone" data-lightbox="5">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <div class="portfolio__placeholder">
+                <span class="portfolio__category-icon">🎂</span>
+                <span>Birthday Milestone</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Festival 2 -->
+        <div class="portfolio__item portfolio__item--tall" data-category="festival" role="listitem">
+          <div class="portfolio__thumb">
+            <div class="portfolio__img-wrap portfolio__color--1">
+              <div class="portfolio__overlay">
+                <button class="portfolio__expand" aria-label="View Seemantham Ritual" data-lightbox="6">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <div class="portfolio__placeholder">
+                <span class="portfolio__category-icon">🌼</span>
+                <span>Seemantham Ritual</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Frames 2 -->
+        <div class="portfolio__item" data-category="frames" role="listitem">
+          <div class="portfolio__thumb">
+            <div class="portfolio__img-wrap portfolio__color--3">
+              <div class="portfolio__overlay">
+                <button class="portfolio__expand" aria-label="View Canvas Wall Art" data-lightbox="7">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+              <div class="portfolio__placeholder">
+                <span class="portfolio__category-icon">🖼️</span>
+                <span>Canvas Wall Art</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <button class="lightbox__prev"  id="lightboxPrev"  aria-label="Previous image">‹</button>
+    <button class="lightbox__next"  id="lightboxNext"  aria-label="Next image">›</button>
+    <div class="lightbox__content">
+      <div class="lightbox__img-area" id="lightboxImg">
+        <div class="lightbox__placeholder" id="lightboxPlaceholder"></div>
+      </div>
+      <div class="lightbox__caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  STATISTICS SECTION                         -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="stats section" id="stats" aria-label="Studio Statistics">
+    <div class="stats__bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-item scroll-reveal">
+          <div class="stat-item__number" data-target="1200" data-suffix="+">0</div>
+          <div class="stat-item__label">Happy Clients</div>
+        </div>
+        <div class="stat-item scroll-reveal">
+          <div class="stat-item__number" data-target="500" data-suffix="+">0</div>
+          <div class="stat-item__label">Weddings Completed</div>
+        </div>
+        <div class="stat-item scroll-reveal">
+          <div class="stat-item__number" data-target="10" data-suffix="+">0</div>
+          <div class="stat-item__label">Years Experience</div>
+        </div>
+        <div class="stat-item scroll-reveal">
+          <div class="stat-item__number" data-target="50000" data-suffix="+">0</div>
+          <div class="stat-item__label">Photos Delivered</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  TESTIMONIALS SECTION                       -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section__intro scroll-reveal">
+        <div class="section__label">Voices of Joy</div>
+        <h2 class="section__heading" id="testimonials-heading">
+          What Our Families <em>Say</em>
+        </h2>
+      </div>
+
+      <div class="testimonials__slider scroll-reveal" id="testimonialSlider" aria-live="polite">
+        <div class="testimonials__track" id="testimonialTrack">
+
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "Venba Studio captured our wedding like a Mani Ratnam film. Every frame tells our love story. The team was incredibly professional and made us feel like royalty on our special day."
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">RP</div>
+              <div>
+                <div class="testimonial-card__name">Ramesh & Priya</div>
+                <div class="testimonial-card__detail">Wedding – Coimbatore, 2024</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "Our baby's newborn photos turned out to be absolute masterpieces. The team was so patient and gentle with our little one. We'll treasure these photos forever."
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">KS</div>
+              <div>
+                <div class="testimonial-card__name">Kavitha & Suresh</div>
+                <div class="testimonial-card__detail">Baby Shoot – Salem, 2024</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "The yellow bathing ceremony photos are vibrant, emotional and so beautifully composed. Every aunty in our family wants a copy. Venba Studio is truly the best in Tamil Nadu!"
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">ML</div>
+              <div>
+                <div class="testimonial-card__name">Meenakshi & Lakshmanan</div>
+                <div class="testimonial-card__detail">Yellow Bathing Festival – Madurai, 2023</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "The custom photo frame they created for our anniversary is hanging pride of place in our living room. The craftsmanship and quality is exceptional. Highly recommend!"
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">AV</div>
+              <div>
+                <div class="testimonial-card__name">Anand & Vimala</div>
+                <div class="testimonial-card__detail">Photo Frame Work – Chennai, 2024</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card" role="article">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              "From the first call to the album delivery, the experience was seamless and luxurious. Our wedding album is beyond anything we imagined. Pure art. Pure emotion."
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">DM</div>
+              <div>
+                <div class="testimonial-card__name">Dinesh & Malathi</div>
+                <div class="testimonial-card__detail">Wedding – Tirupur, 2023</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="testimonials__controls scroll-reveal">
+        <button class="slider-btn" id="sliderPrev" aria-label="Previous review">‹</button>
+        <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Review pages"></div>
+        <button class="slider-btn" id="sliderNext" aria-label="Next review">›</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  CONTACT SECTION                            -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="contact section" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section__intro scroll-reveal">
+        <div class="section__label">Get In Touch</div>
+        <h2 class="section__heading" id="contact-heading">
+          Begin Your <em>Story</em>
+        </h2>
+        <p class="section__sub">We'd love to be part of your most beautiful memories</p>
+      </div>
+
+      <div class="contact__layout">
+
+        <!-- Contact Info -->
+        <div class="contact__info scroll-reveal">
+          <div class="contact__info-item">
+            <div class="contact__info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21L8.5 10.5a11.036 11.036 0 005 5l1.113-1.724a1 1 0 011.21-.502l4.493 1.498A1 1 0 0121 15.72V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div>
+              <div class="contact__info-label">Call / WhatsApp</div>
+              <a href="tel:+919876543210" class="contact__info-value">+91 98765 43210</a>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <div class="contact__info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="contact__info-label">Email Us</div>
+              <a href="mailto:hello@venbastudio.com" class="contact__info-value">hello@venbastudio.com</a>
+            </div>
+          </div>
+          <div class="contact__info-item">
+            <div class="contact__info-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke="currentColor" stroke-width="2"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div>
+              <div class="contact__info-label">Visit Us</div>
+              <div class="contact__info-value">123 Studio Lane, Gandhipuram<br>Coimbatore – 641012, Tamil Nadu</div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/919876543210?text=Hello%20Venba%20Studio%2C%20I'd%20like%20to%20book%20a%20session." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp" aria-label="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chat on WhatsApp
+          </a>
+
+          <!-- Studio hours -->
+          <div class="contact__hours">
+            <div class="contact__hours-title">Studio Hours</div>
+            <div class="contact__hours-row"><span>Mon – Sat</span><span>9:00 AM – 8:00 PM</span></div>
+            <div class="contact__hours-row"><span>Sunday</span><span>By Appointment</span></div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact__form-wrap scroll-reveal">
+          <form class="contact__form" id="contactForm" novalidate aria-label="Booking enquiry form">
+            <div class="form__group">
+              <label for="name" class="form__label">Your Name *</label>
+              <input type="text" id="name" name="name" class="form__input" placeholder="e.g. Ramesh Kumar" required autocomplete="name" />
+              <span class="form__error" id="nameError" role="alert"></span>
+            </div>
+            <div class="form__group">
+              <label for="phone" class="form__label">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" class="form__input" placeholder="+91 98765 43210" required autocomplete="tel" />
+              <span class="form__error" id="phoneError" role="alert"></span>
+            </div>
+            <div class="form__group">
+              <label for="email" class="form__label">Email Address</label>
+              <input type="email" id="email" name="email" class="form__input" placeholder="you@example.com" autocomplete="email" />
+            </div>
+            <div class="form__group">
+              <label for="service" class="form__label">Service Required *</label>
+              <select id="service" name="service" class="form__select" required>
+                <option value="" disabled selected>Select a service</option>
+                <option value="wedding">Wedding Photography</option>
+                <option value="baby">Baby Shoot</option>
+                <option value="festival">Yellow Bathing Festival</option>
+                <option value="frames">Photo Frame Work</option>
+                <option value="other">Other / Multiple</option>
+              </select>
+              <span class="form__error" id="serviceError" role="alert"></span>
+            </div>
+            <div class="form__group">
+              <label for="date" class="form__label">Event Date</label>
+              <input type="date" id="date" name="date" class="form__input" />
+            </div>
+            <div class="form__group form__group--full">
+              <label for="message" class="form__label">Message</label>
+              <textarea id="message" name="message" class="form__textarea" rows="4" placeholder="Tell us about your special occasion..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--gold form__submit" id="submitBtn">
+              <span class="btn__text">Send Enquiry</span>
+              <span class="btn__loader" hidden aria-hidden="true">Sending…</span>
+            </button>
+            <div class="form__success" id="formSuccess" hidden role="status">
+              <span>✓</span> Thank you! We'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  FOOTER                                     -->
+  <!-- ═══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+
+          <div class="footer__brand">
+            <div class="footer__logo">
+              <span class="footer__logo-emblem">VS</span>
+              <span>Venba<em>Studio</em></span>
+            </div>
+            <p class="footer__tagline">Capturing Emotions Forever</p>
+            <p class="footer__desc">Tamil Nadu's premier luxury photography studio, preserving your most precious memories with cinematic artistry since 2015.</p>
+            <div class="footer__social">
+              <a href="https://instagram.com/venbastudio" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Venba Studio on Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              </a>
+              <a href="https://facebook.com/venbastudio" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Venba Studio on Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="https://youtube.com/@venbastudio" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Venba Studio on YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+              <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Venba Studio on WhatsApp">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer__col">
+            <div class="footer__col-title">Quick Links</div>
+            <ul class="footer__links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <div class="footer__col-title">Services</div>
+            <ul class="footer__links">
+              <li><a href="#services">Wedding Photography</a></li>
+              <li><a href="#services">Baby Shoot</a></li>
+              <li><a href="#services">Yellow Bathing Festival</a></li>
+              <li><a href="#services">Photo Frame Work</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <div class="footer__col-title">Contact</div>
+            <ul class="footer__links footer__contact-links">
+              <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+              <li><a href="mailto:hello@venbastudio.com">hello@venbastudio.com</a></li>
+              <li>123 Studio Lane, Gandhipuram<br>Coimbatore – 641012</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <div class="footer__bottom-inner">
+          <p class="footer__copy">© <span id="footerYear">2025</span> Venba Studio. All rights reserved. Crafted with ❤️ in Tamil Nadu.</p>
+          <div class="footer__bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!--  FLOATING BUTTONS                           -->
+  <!-- ═══════════════════════════════════════════ -->
+  <a href="https://wa.me/919876543210?text=Hello%20Venba%20Studio%2C%20I'd%20like%20to%20book%20a%20session."
+     target="_blank" rel="noopener noreferrer"
+     class="fab fab--whatsapp"
+     id="fabWhatsapp"
+     aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="fab__label">WhatsApp</span>
+  </a>
+
+  <button class="fab fab--top" id="backToTop" aria-label="Back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="react.js"></script>
 </body>
-
 </html>
